@@ -3,6 +3,7 @@
 Food from supermarkets and other stores, and water from the water companies, has been found to contain high levels of BPA, which impacts natural hormones, with an effect on energy levels, stamina, mood, etc.. A reliance on store-purchased good would mean one is at their mercy, having to eat mostly processed food, high chemicals and micro-plastic particles. Further, almost all store-purchased food stock is high in sugar, which rather defeats the point of any exercise/fitness efforts, and brings a risk of diabetes, cancer, etc.. Primarily, be beneficial to eat more fresh vegetables than biscuits, etc., and preferably not those grown on mass by corporate farming enterprises, who coat them in pesticides known to cause serious health issues.
 
 **Aim**
+
 To eat more healthily, including home-grown tastier veggies, and in the spirit of a circular economy, recycle old food stock.
 
 **Objectives**
